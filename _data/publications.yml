@@ -1,5 +1,13 @@
 main:
 
+  - title: "Reinforcement Learning for VLAs Requires Updating Only a Single Layer"
+    authors: <strong>Yueru Jia</strong>, Perry Dong, Dorsa Sadigh, Chelsea Finn, Shanghang Zhang
+    conference_short: arXiv 2026
+    conference: arXiv Preprint, 2026.
+    pdf: https://arxiv.org/pdf/2611.37735
+    page: https://jiayueru.github.io/single-layer-vla-website/
+    image: ./assets/img/single_layer_vla_teaser.png
+
   - title: "Q-Learning With World Models"
     authors: Perry Dong*, <strong>Yueru Jia*</strong>, Chelsea Finn, Dorsa Sadigh
     conference_short: arXiv 2026
