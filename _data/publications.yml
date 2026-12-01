@@ -6,9 +6,9 @@ main:
     conference: arXiv Preprint, 2026.
     pdf: https://arxiv.org/pdf/2611.37735
     page: https://jiayueru.github.io/single-layer-vla-website/
-    image: ./assets/img/single_layer_figure2.png
-    image_width: 1506
-    image_height: 565
+    image: ./assets/img/single_layer_figure2_ab.png
+    image_width: 1035
+    image_height: 389
     highlights_source: https://arxiv.org/abs/2611.37735
     highlights:
       - "A single action expert layer can match full VLA fine-tuning across five LIBERO tasks during online RL."
