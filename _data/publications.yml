@@ -1,7 +1,7 @@
 main:
 
   - title: "Reinforcement Learning for VLAs Requires Updating Only a Single Layer"
-    authors: <strong>Yueru Jia</strong>, Perry Dong, Dorsa Sadigh, Chelsea Finn, Shanghang Zhang
+    authors: <strong>Yueru Jia*</strong>, Perry Dong*, Dorsa Sadigh, Chelsea Finn, Shanghang Zhang
     conference_short: arXiv 2026
     conference: arXiv Preprint, 2026.
     pdf: https://arxiv.org/pdf/2611.37735
